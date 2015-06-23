@@ -8,5 +8,6 @@
 | Brian Gill    | Developer      |     Nexus 6    |
 | Steve Lovejoy | Developer      |        -       |
 | George G      | Contributor    |     Nexus 5    |
-| Roby          | Off Topic Man  |        -       |
+| Safvan        | Device Maintainer | OnePlus One |
 | Chinmay Kunkikar| Device Maintainer | Xperia Sola |
+| Roby          | Off Topic Man  |        -       |
