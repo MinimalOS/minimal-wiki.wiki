@@ -9,6 +9,11 @@
 * Double-tap Statubar or Navbar to sleep.
 * Clock Customization [Left,Center,Right].
 * Battery Status Style.
+* Privacy Guard.
+* Blacklist.
+* Filter Notifications.
+* Quick Pin Unlock.
+* Gesture Unlock.
 * Quick Settings.
 * Quick Pulldown.
 * Show Weather [It will be removed soon].
