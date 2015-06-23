@@ -32,3 +32,4 @@
 * Ambient Display Customization.
 * Silent Mode.
 * Battery Light Customization.
+* LED Notification Customization.
