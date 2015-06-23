@@ -13,6 +13,10 @@
 * Privacy Guard.
 * Blacklist.
 * Filter Notifications.
+* Smart Call.
+* Smart Mute.
+* Detailed Caller Information.
+* Phone Number Lookup.
 * Quick Pin Unlock.
 * Gesture Unlock.
 * Quick Settings.
