@@ -3,6 +3,7 @@
 ***
 
 * Memory leak fixes and other fixes from AOSP.
+* Layers 2.1 Support [Latest].
 * Notification Ticker.
 * Statusbar Brightness Control.
 * Show Notification Count.
