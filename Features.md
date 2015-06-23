@@ -1,0 +1,28 @@
+## Features
+
+***
+
+* Memory leak fixes and other fixes from AOSP.
+* Notification Ticker.
+* Statusbar Brightness Control.
+* Show Notification Count.
+* Double-tap Statubar or Navbar to sleep.
+* Clock Customization [Left,Center,Right].
+* Battery Status Style.
+* Quick Settings.
+* Quick Pulldown.
+* Show Weather [It will be removed soon].
+* Ability to disable Heads up. 
+* Force Expanded Notification.
+* Advanced Reboot.
+* Screen Record.
+* Clear All Recents [Top right, Top left, Top center, Bottom right, Bottom left, Bottom center].
+* Show Search Bar in Recents Menu.
+* LCD Density.
+* Navbar Customization.
+* Navrings Customization.
+* Re-Orient Volume Buttons.
+* Expanded Desktop.
+* Ambient Display Customization.
+* Silent Mode.
+* Battery Light Customization.
