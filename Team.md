@@ -9,5 +9,5 @@
 | Steve Lovejoy | Contributor     |        -       |
 | George G      | Contributor    |     Nexus 5    |
 | Safvan        | Device Maintainer | OnePlus One |
-| Chinmay       | Device Maintainer | Xperia Sola |
+| Chinmay       | Contributor | Xperia Sola |
 | Roby          | Off Topic Man  |        -       |
