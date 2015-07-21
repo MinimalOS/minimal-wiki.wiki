@@ -4,6 +4,8 @@
 
 * Memory leak fixes and other fixes from AOSP.
 * Layers 2.1 Support [Latest].
+* UBER Toolchain 4.9.4.
+* GRAPHITE, GGCONLY, KRAIT, FFAST MATH Optimizations.
 * Notification Ticker.
 * Statusbar Brightness Control.
 * Show Notification Count.
@@ -37,3 +39,4 @@
 * Silent Mode.
 * Battery Light Customization.
 * LED Notification Customization.
+* Disable fullscreen keyboard.
