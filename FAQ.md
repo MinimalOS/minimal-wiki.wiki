@@ -19,3 +19,7 @@ We do not officially support devices that we do not own. You can build it for yo
 **Q4 :** Can you add feature XYZ?
 
 No.
+
+**Q5 :** Can I make a build for XYZ device and post it on XDA?
+
+Please ask us before you do so.
