@@ -23,3 +23,11 @@ No.
 **Q5 :** Can I make a build for XYZ device and post it on XDA?
 
 Please ask us before you do so.
+
+**Q6 :** I hit the Flash now button but nothing happened, what am I doing wrong?
+
+Please change your selinux from enforing to permissive then reboot your phone and make sure the selinux is permissive and then hit the Flash now.
+
+**Q7 :** All my Google Apps are gone after the delta update, what do I do?
+
+Flash your GApps package again and for future you must copy your gapps over to the FlashAfterUpdate folder inside the OpenDelta update folder before flashing.
